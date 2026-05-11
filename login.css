@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #000;
+}
+
+/* ===== LOGIN ===== */
+
+.login {
+    height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)),
+
+        url("image1.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* LOGIN BOX */
+
+.login-box {
+    width: 400px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    backdrop-filter: blur(12px);
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* TITLE */
+
+.login-box h2 {
+    color: white;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    text-align: center;
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+/* INPUTS */
+
+.input-box {
+    background: rgba(255, 255, 255, 0.08);
+
+    padding: 15px;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.input-box i {
+    color: #ff9800;
+    font-size: 18px;
+}
+
+.input-box input {
+    background: none;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 15px;
+}
+
+/* REMEMBER */
+
+.remember {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    font-size: 14px;
+}
+
+.remember label {
+    color: #ccc;
+}
+
+.remember a {
+    color: #ff9800;
+    text-decoration: none;
+}
+
+/* BUTTON */
+
+button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    background: #ff9800;
+
+    color: white;
+
+    font-size: 16px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffb52e;
+    transform: scale(1.03);
+}
+
+/* REGISTER */
+
+.register {
+    text-align: center;
+    margin-top: 20px;
+    color: #bbb;
+}
+
+.register a {
+    color: #ff9800;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:500px) {
+
+    .login-box {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+}
